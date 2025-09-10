@@ -1,0 +1,197 @@
+/* ====== ESTILO GERAL ====== */
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  background-color: #f9f6f1; /* fundo bege de pergaminho */
+  color: #2c2c2c;
+  line-height: 1.6;
+}
+
+/* ====== HEADER ====== */
+header {
+  background: linear-gradient(90deg, #5c3317, #8b5e34); /* tons terrosos */
+}
+.nav-link {
+  font-weight: 600;
+  transition: color 0.3s ease;
+  font-size: 1.1rem;
+}
+.nav-link:hover {
+  color: #d4af37 !important; /* dourado */
+}
+
+/* Centralizar menu */
+header nav {
+  justify-content: center !important;
+}
+header ul {
+  gap: 30px;
+}
+
+/* ====== SEÇÃO INÍCIO ====== */
+.inicio-fundo {
+  background: linear-gradient(rgba(92,51,23,0.6), rgba(139,94,52,0.6)),
+              url("img/historia.png") no-repeat center center/cover;
+  min-height: 80vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff8dc;
+}
+
+.inicio-fundo::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(92,51,23,0.3);
+}
+
+.inicio-texto {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+}
+
+.inicio-texto h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ffd700; /* destaque dourado */
+}
+
+.inicio-texto .subtitulo {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-top: 15px;
+  color: #fff8dc;
+}
+
+.inicio-texto p {
+  margin: 20px 0;
+  font-size: 1.2rem;
+}
+
+.botao-inicio {
+  background-color: #8b5e34;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.botao-inicio:hover {
+  background-color: #5c3317;
+  transform: scale(1.05);
+}
+
+.btn-outline-light {
+  border: 2px solid #fff8dc;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff8dc;
+  color: #5c3317;
+  transform: scale(1.05);
+}
+
+/* ====== SOBRE ====== */
+#sobre {
+  background: linear-gradient(135deg, #ffffff, #f3e9dc);
+  padding: 80px 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+}
+#sobre h2 {
+  color: #5c3317;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ====== PERÍODOS HISTÓRICOS ====== */
+#atuacao {
+  background: #e5d5c3;
+  padding: 80px 20px;
+  border-radius: 20px;
+}
+.box-atuacao {
+  background: #ffffff;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+.box-atuacao:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+.box-atuacao i {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #8b5e34;
+}
+
+/* ====== GALERIA ====== */
+#galeria {
+  background: #f7f3ef;
+  padding: 60px 20px;
+  border-radius: 20px;
+}
+
+/* ====== CONTATO COM FUNDO ====== */
+.contato-fundo {
+  background: linear-gradient(rgba(92,51,23,0.7), rgba(139,94,52,0.7)),
+              url("img/historia.png") no-repeat center center/cover;
+  padding: 80px 20px;
+  border-radius: 20px;
+  position: relative;
+  color: #fff8dc;
+}
+
+/* Formulário */
+.contato-fundo .formulario {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+  color: #2c2c2c;
+}
+.contato-fundo h2 {
+  color: #5c3317;
+}
+.contato-fundo p.text-muted {
+  color: #6c757d;
+}
+
+/* ====== BOTÕES ====== */
+.tamanho-botao {
+  background-color: #8b5e34;
+  border: none;
+}
+.tamanho-botao:hover {
+  background-color: #5c3317;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background: #5c3317;
+  color: #ffffff;
+  font-size: 0.95rem;
+  padding: 20px 10px;
+}
+footer i {
+  font-size: 1.6rem;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+footer i:hover {
+  color: #ffd700;
+}
+
+/* ====== GALERIA (efeito nas imagens) ====== */
+#galeria img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#galeria img:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
